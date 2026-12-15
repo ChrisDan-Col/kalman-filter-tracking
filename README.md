@@ -2,16 +2,16 @@
 
 This project implements two computer vision tasks on a parachute image sequence: shape and texture feature extraction, and Kalman filter-based object tracking.
 
-## Task 1 — Feature Extraction (`Feature.m`)
+## Task 1 - Feature Extraction (`Feature.m`)
 
 Extracts shape and texture descriptors from segmented parachute objects across the image sequence:
 
-- **Shape features** (via `regionprops`): solidity, non-compactness, circularity, and eccentricity — characterising the parachute silhouette geometry.
-- **Texture features** (HOG — Histogram of Oriented Gradients): gradient magnitudes and directions computed via `imgradient`, accumulated into 4 directional bins (0°, 45°, 90°, 135°).
+- **Shape features** (via `regionprops`): solidity, non-compactness, circularity, and eccentricity - characterising the parachute silhouette geometry.
+- **Texture features** (HOG - Histogram of Oriented Gradients): gradient magnitudes and directions computed via `imgradient`, accumulated into 4 directional bins (0°, 45°, 90°, 135°).
 
 Features are extracted per frame and visualised to show how the parachute's appearance changes during descent.
 
-## Task 2 — Kalman Filter Tracking (`Tracking.m`)
+## Task 2 - Kalman Filter Tracking (`Tracking.m`)
 
 Implements a Kalman filter to track the parachute centroid across consecutive frames:
 
@@ -25,8 +25,8 @@ The tracker handles frame-to-frame association and visualises the predicted vs. 
 
 ## Data
 
-- **`parachute/images/`** — PNG image sequence
-- **`parachute/GT/`** — binary ground-truth masks used to extract centroids for tracking
+- **`parachute/images/`** - PNG image sequence
+- **`parachute/GT/`** - binary ground-truth masks used to extract centroids for tracking
 
 ## Tools
 
@@ -34,5 +34,5 @@ MATLAB Image Processing Toolbox, `regionprops`, `imgradient`
 
 ---
 
-**Module:** Computer Vision (CMP9135) — University of Lincoln, School of Computer Science  
+**Module:** Computer Vision (CMP9135) - University of Lincoln, School of Computer Science  
 **Submitted as:** Assessment 2 | Academic Year 2025/2026
